@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cake Order Form</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🍰 Cake Order Form</h1>
+    
+    <label for="name">Customer Name</label>
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <label for="flavor">Choose Cake Flavor</label>
+    <select id="flavor">
+      <option value="500">Chocolate - ₹500</option>
+      <option value="450">Vanilla - ₹450</option>
+      <option value="550">Red Velvet - ₹550</option>
+      <option value="600">Black Forest - ₹600</option>
+    </select>
+
+    <label for="size">Select Size</label>
+    <select id="size">
+      <option value="1">Small (1x)</option>
+      <option value="1.5">Medium (1.5x)</option>
+      <option value="2">Large (2x)</option>
+    </select>
+
+    <label for="extras">Extra Toppings</label>
+    <select id="extras">
+      <option value="0">None</option>
+      <option value="50">Choco Chips - ₹50</option>
+      <option value="100">Nuts - ₹100</option>
+      <option value="150">Fruits - ₹150</option>
+    </select>
+
+    <label for="qty">Quantity</label>
+    <input type="number" id="qty" value="1" min="1">
+
+    <button id="calcBtn">Calculate Total</button>
+
+    <div class="result" id="result">Total Price: ₹0</div>
+  </div>
+</body>
+</html>

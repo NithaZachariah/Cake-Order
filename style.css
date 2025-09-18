@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url("https://as1.ftcdn.net/jpg/03/26/12/10/1000_F_326121059_ZTlgWf60BPsm6McVWo81qItzAy5eLKuk.jpg") no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 50%;
+  margin: 40px auto;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.9); /* semi-transparent white */
+  border-radius: 12px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.3);
+}
+
+h1 {
+  text-align: center;
+  color: #b71491;
+}
+
+/* Rest remains same */
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 15px;
+}
+
+select, input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background: #b71491;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b71491;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 10px;
+  background: #f9efe7;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  color: #333;
+}
